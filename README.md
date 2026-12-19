@@ -67,3 +67,5 @@ The main quantitative comparison uses a locked 200-pair STIPLAR subset. Human re
 - Keep private review answer keys separate from blinded materials until reviewing is complete.
 - Stage 13 scores compare normalized local word crops. Interpret them as local appearance measures rather than full-scene reconstruction scores.
 - Verify checkpoint identity and metric attribution before reporting automatic OCR comparisons.
+
+
