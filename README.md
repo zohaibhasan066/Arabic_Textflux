@@ -11,7 +11,6 @@ A research codebase for evaluating Arabic scene-text editing with TextFlux. This
 - [Setup](#-setup)
 - [Data and model requirements](#-data-and-model-requirements)
 - [Reproducibility notes](#-reproducibility-notes)
-- [Attribution](#-attribution)
 
 ## 🗂️ Repository files
 
